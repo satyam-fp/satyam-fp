@@ -1,15 +1,29 @@
 # Satyam Kumar 👋
 
-🚀 **Founding Member & Head of AI @ [Mixar](https://mixar.app)** | 🤖 **AI-native fork of Blender**
+🚀 **Chief AI Officer @ [Mixar](https://mixar.app)** | 🤖 **Building an AI-native fork of Blender**
 
-> Building foundational ML models for the next-gen AI-native 3D editor.
+> I build hard AI systems — then automate the path from idea to a verified release.
 
-I build tools to make 3D content creation more intuitive and efficient. Currently deep in the AI-native development paradigm — training ML models from scratch for 3D workflows like UV unwrapping, procedural texturing, 3D object generation, and scene reconstruction.
+At Mixar, I work across 3D ML, native desktop systems, agentic backends, and GPU infrastructure. My current obsession is engineering leverage: if a workflow is slow, fragile, or repetitive, I turn it into a system.
+
+---
+
+## ⚙️ Current Obsession: The Automated Ship Loop
+
+I'm building a QA harness that drives the real Mixar desktop app like a user and follows work through its agentic backend. It can click, type, drag, drop files, cross native windows, operate custom-drawn 3D interfaces, wait on agent and GPU work, and verify the result inside Blender.
+
+- **Semantic interaction** — targets operators, properties, and custom UI surfaces instead of hard-coded screen coordinates
+- **Full-system coverage** — follows real actions through desktop UI, WebSockets, agent execution, GPU jobs, and assets returning to Blender
+- **State + vision** — combines machine-readable assertions with targeted screenshots, so a green test also has to look right
+- **Replayable by default** — every important workflow and regression becomes an isolated scenario that can run repeatedly
+
+The goal is a self-improving development harness that turns fragile manual QA into an automated ship loop — and unlocks up to **10× faster shipping** across one of the hardest surfaces to test: a native 3D desktop application connected to a large agentic backend.
 
 ---
 
 ## Current Projects
 
+- **Automated Ship Loop** — Semantic desktop E2E, full agent/GPU execution, state assertions, and visual verification for Mixar
 - **Scene Reconstruction Pipeline** — Single image → full 3D scene in Blender, using VGGT (geometry), SAM 3 (segmentation), SAM3D (per-object 3D reconstruction), MoGe (monocular geometry), and Claude VLM (semantic labeling)
 - **Seam Prediction Model** — ML model for automated UV unwrapping
 - **Scene-AST** — Structured scene representation for better 3D context retrieval with LLMs
@@ -33,7 +47,10 @@ I build tools to make 3D content creation more intuitive and efficient. Currentl
 
 **Engineering**
 <p>
+  <img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/-WebSockets-010101?style=flat-square" />
+  <img src="https://img.shields.io/badge/-E2E%20Automation-2E8B57?style=flat-square" />
   <img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
 </p>
 
@@ -41,10 +58,11 @@ I build tools to make 3D content creation more intuitive and efficient. Currentl
 
 ## 🌱 What I'm Doing
 
+- **Automating the ship loop** — Turning native UI, agent execution, GPU work, and visual QA into one replayable development harness
 - **Building in AI** — Shipping AI/ML features at Mixar to make 3D content creation more intuitive and efficient
 - **Scene Reconstruction R&D** — Combining VGGT, SAM3D, and MoGe into a unified pipeline that turns a single photo into an editable Blender scene
 - **Reading papers** — 3D computer vision, mesh generation, PBR texture generation, monocular depth/geometry estimation, LLM reasoning, and agentic workflows
-- **Exploring agents** — How autonomous systems can change 3D content creation
+- **Building agents** — Making autonomous systems reliable enough to create inside a complex 3D desktop application
 
 ---
 
@@ -52,7 +70,8 @@ I build tools to make 3D content creation more intuitive and efficient. Currentl
 
 - 🐦 **Twitter/X**: [@_satyam_ai](https://x.com/_satyam_ai)
 - 📧 **Email**: [satyam@mixar.app](mailto:satyam@mixar.app)
-- 🌐 **Website**: [mixar.app](https://mixar.app)
+- 🌐 **Portfolio**: [satyam-fp.github.io](https://satyam-fp.github.io)
+- 🧩 **Mixar**: [mixar.app](https://mixar.app)
 
 ---
 
@@ -71,6 +90,8 @@ I build tools to make 3D content creation more intuitive and efficient. Currentl
 ## 🛠️ Recent Velocity
 
 <!-- RECENT-VELOCITY:START -->
+- 🚀 Built a semantic GUI QA harness that drives the real Mixar desktop app end to end: native and temporary windows, custom-drawn Blender surfaces, agent turns, GPU jobs, and generated assets returning to the scene.
+- 🔧 Combined real clicks, typing, drags, and file drops with state assertions and targeted screenshots; isolated every scenario behind a clean reload so failures are replayable instead of contaminating the next test.
 - 🚀 Built a 3D-to-video pipeline on top of LTX-2 (22B open-weight video diffusion). Blender renders depth + cryptomatte + a first-frame style anchor; the runner stacks IC-LoRA adapters and generates per shot. Geometry and camera come from the 3D scene; material and light come from the prompt. ~80s per 5s clip on a single RTX 6000.
 - 🔧 Tuned the baseline empirically: mapped which LoRA stacks help vs. degrade the 22B distilled checkpoint, identified the 128-divisible resolution constraint (compound stride through VAE, IC-LoRA reference downscale, and patchifier), found the 121-frame single-clip coherence ceiling, and debugged attention-mask semantics that were wiping out background geometry.
 
