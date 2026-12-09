@@ -94,7 +94,7 @@ The goal is a self-improving development harness that turns fragile manual QA in
 ## 🛠️ Recent Velocity
 
 <!-- RECENT-VELOCITY:START -->
-- 🚀 Shipped Tachyon Sprint, a browser racing game (Rust + Bevy → WebAssembly/WebGPU) with 8-car races and ghost time trials, public within a week of the first commit. It and two test games were built by 274 agents in ten days, including judges that never saw the code they scored,  on Tachyon, the agent-first game engine I conceived, and is live on play.mixar.app.
+- 🚀 Shipped Tachyon Sprint, a browser racing game (Rust + Bevy → WebAssembly/WebGPU) with 8-car races and ghost time trials, live on play.mixar.app and public within a week of its first commit. It was built on Tachyon, the agent-first game engine I conceived: 274 agents in ten days built it and two test games, including judges that never saw the code they scored.
 - 🔧 Cut Sprint's time-to-menu from 19.9 s to under 0.2 s and its first-visit load from 11–18 s to 2.6–5 s; static draw parts went from 2,762 to 77.
 - 🚀 Shipped Patangbazi: rooftop kite fighting on phones, with sky and wind from your live local weather, tilt steering and friend rooms (play.mixar.app/patangbazi).
 - 🚀 Built agent pipelines that write whole 3D cars as Blender Python, judged each round by fresh agents and rendered on Daytona spot-GPU fleets. 9 cars are live at play.mixar.app/cars. Open-sourced gt-car-from-scratch (3,809-line script, 13★) and race-car-from-code (a 1.4M-triangle car from one script).
