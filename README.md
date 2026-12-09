@@ -4,7 +4,7 @@
 
 > I build hard AI systems — then automate the path from idea to a verified release.
 
-At Mixar, I work across 3D ML, native desktop systems, agentic backends, and GPU infrastructure. I designed and shipped the production Blender agent — past 10,000 user interactions — and my standing obsession is engineering leverage: if a workflow is slow, fragile, or repetitive, I turn it into a system.
+At Mixar, I work across 3D ML, native desktop systems, agentic backends, and GPU infrastructure. I designed and shipped the production Blender agent — past 61,000 turns in 14,000+ user sessions — and my standing obsession is engineering leverage: if a workflow is slow, fragile, or repetitive, I turn it into a system.
 
 ---
 
@@ -23,7 +23,7 @@ The goal is a self-improving development harness that turns fragile manual QA in
 
 ## Current Projects
 
-- **Mixie — the Blender Agent** — LangGraph supervisor + specialist lanes with in-lane self-verification, past **10,000 user interactions** in production
+- **Mixie — the Blender Agent** — LangGraph supervisor + specialist lanes with in-lane self-verification, **61,000+ turns in 14,000+ user sessions** in production
 - **Agent Insights** — LLM-judged analytics over every agent session: reconstructed chats, session profiles, retention
 - **Director** — Native C++ camera-directing workspace driving Seedance 2.5 scene-to-video
 - **Automated Ship Loop** — Semantic desktop E2E, full agent/GPU execution, state assertions, and visual verification for Mixar
