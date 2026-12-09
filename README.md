@@ -1,35 +1,17 @@
-# Satyam Kumar 👋
+# Satyam Kumar
 
-🚀 **Head of AI @ [Mixar](https://mixar.app)** (founding team: pre-funding → $140K ARR) | 🤖 **Building an AI-native fork of Blender**
+**Head of AI @ [Mixar](https://mixar.app)** · founding team (joined pre-funding; now $140K ARR and 16,000+ users) · Bengaluru
 
-> I build hard AI systems — then automate the path from idea to a verified release.
-
-At Mixar, I work across 3D ML, native desktop systems, agentic backends, and GPU infrastructure. I designed and shipped the production Blender agent — past 61,000 turns in 14,000+ user sessions — and my standing obsession is engineering leverage: if a workflow is slow, fragile, or repetitive, I turn it into a system.
+I architect production agents and build the evals that measure them. Mixar's agent has run **61,490 turns for 5,380+ users** (Jul–Dec 2026, median $0.22 and 88 s per turn); blind-judged routing on production traffic cut wrong destinations from **22.4% to 4.2%**. I conceived **Tachyon**, a game engine built for agents, where **274 agents** built a browser racing game and two test games in ten days, held to judges that never saw the code they scored.
 
 ---
 
-## ⚙️ Current Obsession: The Automated Ship Loop
+## Current work
 
-I'm building a QA harness that drives the real Mixar desktop app like a user and follows work through its agentic backend. It can click, type, drag, drop files, cross native windows, operate custom-drawn 3D interfaces, wait on agent and GPU work, and verify the result inside Blender.
-
-- **Semantic interaction** — targets operators, properties, and custom UI surfaces instead of hard-coded screen coordinates
-- **Full-system coverage** — follows real actions through desktop UI, WebSockets, agent execution, GPU jobs, and assets returning to Blender
-- **State + vision** — combines machine-readable assertions with targeted screenshots, so a green test also has to look right
-- **Replayable by default** — every important workflow and regression becomes an isolated scenario that can run repeatedly
-
-The goal is a self-improving development harness that turns fragile manual QA into an automated ship loop — and unlocks up to **10× faster shipping** across one of the hardest surfaces to test: a native 3D desktop application connected to a large agentic backend.
-
----
-
-## Current Projects
-
-- **Mixie — the Blender Agent** — LangGraph supervisor + specialist lanes with in-lane self-verification, **61,000+ turns in 14,000+ user sessions** in production
-- **Agent Insights** — LLM-judged analytics over every agent session: reconstructed chats, session profiles, retention
-- **Director** — Native C++ camera-directing workspace driving Seedance 2.5 scene-to-video
-- **Automated Ship Loop** — Semantic desktop E2E, full agent/GPU execution, state assertions, and visual verification for Mixar
-- **Scene Reconstruction Pipeline** — Single image → full 3D scene in Blender, using VGGT (geometry), SAM 3 (segmentation), SAM3D (per-object 3D reconstruction), MoGe (monocular geometry), and Claude VLM (semantic labeling)
-- **Seam Prediction Model** — ML model for automated UV unwrapping
-- **Scene-AST** — Structured scene representation for better 3D context retrieval with LLMs
+- **Mixar's production agent** — LangGraph supervisor and specialist lanes driving a live Blender session; routing v2 scored against blind-judged gold; in-lane verification; LLM-judged review of every session (Agent Insights)
+- **Tachyon** — agent-first game engine on Bevy; [Tachyon Sprint](https://play.mixar.app) is live
+- **Cars built by code** — agents write whole 3D cars as Blender Python, judged each round; method open-sourced in [gt-car-from-scratch](https://github.com/satyam-fp/gt-car-from-scratch)
+- **Learn to Move** — a 354-muscle body learning to move with no motion capture (GPU sim + PPO)
 
 ---
 
@@ -59,17 +41,6 @@ The goal is a self-improving development harness that turns fragile manual QA in
 
 ---
 
-## 🌱 What I'm Doing
-
-- **Shipping the agent** — Evolving the production Blender agent: deterministic Classifier-v2 routing, in-lane self-verification, cross-session memory
-- **Automating the ship loop** — Turning native UI, agent execution, GPU work, and visual QA into one replayable development harness
-- **Building in AI** — Shipping AI/ML features at Mixar to make 3D content creation more intuitive and efficient
-- **Scene Reconstruction R&D** — Combining VGGT, SAM3D, and MoGe into a unified pipeline that turns a single photo into an editable Blender scene
-- **Reading papers** — 3D computer vision, mesh generation, PBR texture generation, monocular depth/geometry estimation, LLM reasoning, and agentic workflows
-- **Building agents** — Making autonomous systems reliable enough to create inside a complex 3D desktop application
-
----
-
 ## 📫 Connect
 
 - 🐦 **Twitter/X**: [@_satyam_ai](https://x.com/_satyam_ai)
@@ -78,18 +49,6 @@ The goal is a self-improving development harness that turns fragile manual QA in
 - 🧩 **Mixar**: [mixar.app](https://mixar.app)
 
 ---
-
-## 💡 Random Facts
-
-- IIT Graduate
-- Believe in shipping fast over perfect
-- Coffee-powered
-
----
-
-<p align="left">
-  <sub>⚡ <em>Ship fast. Learn faster.</em></sub>
-</p>
 
 ## 🛠️ Recent Velocity
 
@@ -108,7 +67,7 @@ The goal is a self-improving development harness that turns fragile manual QA in
 <!-- PAST-PROJECTS:START -->
 
 ### May – Aug 2026
-- 🚀 Rebuilt the Mixar Blender agent from scratch and took it to production — a LangGraph supervisor with specialist lanes (modeling, environment, texturing, terrain, generation) that classifies, plans, builds, and verifies its own 3D work in a live Blender session. Now past 10,000 user interactions.
+- 🚀 Rebuilt the Mixar Blender agent from scratch and took it to production — a LangGraph supervisor with specialist lanes (modeling, environment, texturing, terrain, generation) that classifies, plans, builds, and verifies its own 3D work in a live Blender session. (By Dec 2026: 61,490 turns from 5,380+ users.)
 - 🚀 Shipped Classifier v2: the LLM extracts typed facts, a deterministic resolver owns routing — reviewable, unit-testable, and validated in shadow mode against prod traffic before the switch.
 - 🚀 Built in-lane verification: deterministic geometry checks → geometric gate → VLM judge with bounded fix loops, so lanes catch floating, misplaced, or mis-scaled geometry before the user sees it.
 - 🚀 Built Agent Insights: an analytics product over every agent session — turn-aware trace decoding, reconstructed chats, LLM-judged sentiment and session profiles, retention analytics, and a team review workflow.
