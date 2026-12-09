@@ -94,10 +94,9 @@ The goal is a self-improving development harness that turns fragile manual QA in
 ## 🛠️ Recent Velocity
 
 <!-- RECENT-VELOCITY:START -->
-- 🚀 Shipped Tachyon Sprint, a browser racing game (Rust + Bevy → WebAssembly/WebGPU) with 8-car races, ghost time trials and online private rooms. It was built mostly by agents on Tachyon, my agent-first game-dev harness, and is live on play.mixar.app.
-- 🚀 Built Tachyon's multiplayer stack: 3 Rust crates (net / rooms / sync), 110 tests, and simulation that gives byte-identical results natively and in WebAssembly across 73 test vectors.
+- 🚀 Shipped Tachyon Sprint, a browser racing game (Rust + Bevy → WebAssembly/WebGPU) with 8-car races and ghost time trials, public within a week of the first commit. It was built mostly by agents — 274 of them, including judges that never saw the code they scored — on Tachyon, the agent-first game engine I conceived, and is live on play.mixar.app.
 - 🔧 Cut Sprint's time-to-menu from 19.9 s to under 0.2 s and its first-visit load from 11–18 s to 2.6–5 s; static draw parts went from 2,762 to 77.
-- 🚀 Shipped Patangbazi: rooftop kite fighting on phones, with sky and wind from your live local weather, tilt steering, and friend rooms with chat and voice (play.mixar.app/patangbazi).
+- 🚀 Shipped Patangbazi: rooftop kite fighting on phones, with sky and wind from your live local weather, tilt steering and friend rooms (play.mixar.app/patangbazi).
 - 🚀 Built agent pipelines that write whole 3D cars as Blender Python, judged each round by fresh agents and rendered on Daytona spot-GPU fleets. 9 cars are live at play.mixar.app/cars. Open-sourced gt-car-from-scratch (3,809-line script, 13★) and race-car-from-code (a 1.4M-triangle car from one script).
 - 🔧 Built retopo-pipeline, which turns high-poly cars into 200k / 100k / 30k-triangle game LODs. All 9 cars passed every gate, for $46 of spot GPU time.
 - 🚀 Merged 140 PRs in the Mixar app and backend since August: World Compiler (prompt or photo → verified 3D scene), parallel scene tabs with per-tab undo (10-tab stress test, zero cross-tab leaks), Godot + Unreal engine bridges, crash reporting with crash-safe session restore, and MCP access for outside AI assistants.
