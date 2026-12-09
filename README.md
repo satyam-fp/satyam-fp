@@ -1,6 +1,6 @@
 # Satyam Kumar 👋
 
-🚀 **Head of AI @ [Mixar](https://mixar.app)** | 🤖 **Building an AI-native fork of Blender**
+🚀 **Head of AI @ [Mixar](https://mixar.app)** (founding team: pre-funding → $140K ARR) | 🤖 **Building an AI-native fork of Blender**
 
 > I build hard AI systems — then automate the path from idea to a verified release.
 
