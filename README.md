@@ -1,6 +1,6 @@
 # Satyam Kumar 👋
 
-🚀 **Chief AI Officer @ [Mixar](https://mixar.app)** | 🤖 **Building an AI-native fork of Blender**
+🚀 **Head of AI @ [Mixar](https://mixar.app)** | 🤖 **Building an AI-native fork of Blender**
 
 > I build hard AI systems — then automate the path from idea to a verified release.
 
@@ -73,7 +73,7 @@ The goal is a self-improving development harness that turns fragile manual QA in
 ## 📫 Connect
 
 - 🐦 **Twitter/X**: [@_satyam_ai](https://x.com/_satyam_ai)
-- 📧 **Email**: [satyam@mixar.app](mailto:satyam@mixar.app)
+- 📧 **Email**: [satyam.kr1501@gmail.com](mailto:satyam.kr1501@gmail.com)
 - 🌐 **Portfolio**: [satyam-fp.github.io](https://satyam-fp.github.io)
 - 🧩 **Mixar**: [mixar.app](https://mixar.app)
 
